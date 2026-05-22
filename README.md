@@ -1,4 +1,4 @@
-# Routine Assistant - Proyecto de Grado
+# Routine Assistant - Proyecto de Grado - Implementación Sistema de Logs
 
 Aplicación web para la gestión de rutinas y actividades de cuidado de adultos mayores.
 
